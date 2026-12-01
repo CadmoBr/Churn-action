@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/raw/*.csv
+data/processed/*.parquet
+data/*.db
+models/*.joblib
+mlruns/
+mlflow.db
+.pytest_cache/

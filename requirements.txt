@@ -1,0 +1,25 @@
+# Dados e Modelagem
+pandas>=2.2.0
+numpy>=1.26.0
+scikit-learn>=1.5.0
+lightgbm>=4.5.0
+shap>=0.46.0
+joblib>=1.4.0
+
+# MLOps
+mlflow>=2.16.0
+
+# API e Configuração
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+pydantic-settings>=2.5.0
+httpx>=0.27.0
+
+# Persistência e Dashboard
+sqlalchemy>=2.0.35
+streamlit>=1.39.0
+plotly>=5.24.0
+
+# Testes
+pytest>=8.3.0
